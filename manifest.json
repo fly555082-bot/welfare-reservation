@@ -1,0 +1,38 @@
+{
+  "name": "단원구노인복지관 예약",
+  "short_name": "복지관 예약",
+  "description": "단원구노인복지관 자율이용 공간 온라인 예약 시스템",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f1f5f9",
+  "theme_color": "#1e40af",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "예약하기",
+      "url": "./index.html#reserve",
+      "description": "시설 예약"
+    },
+    {
+      "name": "현황판",
+      "url": "./index.html#board",
+      "description": "예약 현황 보기"
+    }
+  ]
+}
